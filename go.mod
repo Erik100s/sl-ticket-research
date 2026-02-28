@@ -1,4 +1,4 @@
-module github.com/Erik100s/sl-ticket-content
+module github.com/Erik100s/sl-ticket-contents
 
 go 1.25.0
 
